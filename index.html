@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎉 Emoji To-Do List with Clock</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🌟 My Editable To-Do List 🌟</h1>
+            <div id="clock">🕒 00:00:00</div>
+            <button id="themeToggle" title="Change theme">🌙</button>
+        </header>
+
+        <div class="controls">
+            <input type="text" id="taskInput" placeholder="✍️ Add a new task..." />
+            <select id="categorySelect">
+                <option value="School">🎓 School</option>
+                <option value="Work">💼 Work</option>
+                <option value="Home">🏠 Home</option>
+                <option value="Gaming">🕹️ Gaming</option>
+                <option value="Personal">💖 Personal</option>
+            </select>
+            <button id="addTask">➕ Add 🎉</button>
+        </div>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="🔍 Search tasks..." />
+        </div>
+
+        <div class="progress">
+            <span id="progressText">0/0 tasks done ✅</span>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
